@@ -42,3 +42,6 @@ python plot_rsrp.py
 | Link status vs. `-110.0 dBm` drop threshold | Active (no link drop) |
 
 ![Serving and candidate gNB RSRP vs. simulation time](rsrp_vs_time.png)
+
+![Centered 4-gNB urban intersection layout in SUMO 1.29.0](Layout%20Proof%20(SUMO).JPG)
+
