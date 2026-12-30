@@ -1,0 +1,5 @@
+﻿<routes>
+    <vType id="car" accel="2.6" decel="4.5" length="4.5" maxSpeed="13.89" color="0,180,255"/>
+    <route id="west_to_east" edges="w_to_c c_to_e"/>
+    <vehicle id="veh0" type="car" route="west_to_east" depart="0"/>
+</routes>
